@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>test</title>
+</head>
+<body>
+<form action="http://localhost:2025/api/auth/register" method="post">
+    <label for="name">Name</label>
+    <input type="text" name="name"><br>
+    <label for="password">Password</label>
+    <input type="password" name="password"><br><br>
+    <label for="role">Role</label>
+    <input type="text" name="roles"><br><br>
+
+    <button type="submit">Register</button>
+</form>
+<br><br><br><br><br><br>
+<form action="http://localhost:2025/api/auth/login" method="post">
+    <label for="name">Name</label>
+    <input type="text" name="name"><br>
+    <label for="password">Password</label>
+    <input type="password" name="password"><br><br>
+    <button type="submit">Login</button>
+</form>
+</body>
+</html>
